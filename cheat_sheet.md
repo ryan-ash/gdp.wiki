@@ -8,6 +8,7 @@
 
 
 # Must Read
+- [A programmer's guide to creating art for your game](http://www.gamefromscratch.com/post/2013/06/11/Creating-art-for-your-game-when-you-are-a-programmer.aspx)
 
 
 # Success Story
@@ -33,7 +34,9 @@
 
 # Tools
 - [LeanTween \[Unity\]](https://www.assetstore.unity3d.com/en/#!/content/3595)
+- [ \[\]]()
 
 
 # Docs
 - [Platform Dependent Compilation \[Unity\]](http://docs.unity3d.com/Manual/PlatformDependentCompilation.html)
+- [Unity to UE4 Migration Guide](https://docs.unrealengine.com/latest/INT/GettingStarted/FromUnity/)
