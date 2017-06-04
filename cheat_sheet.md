@@ -27,6 +27,12 @@
 
 
 # Books
+- [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
+
+
+# Podcast
+- [KDI \[ru\]](http://kdicast.com)
+- [Another Castle \[en\]](http://www.another-castle.org/)
 
 
 # Coding Games
@@ -34,7 +40,7 @@
 
 # Tools
 - [LeanTween \[Unity\]](https://www.assetstore.unity3d.com/en/#!/content/3595)
-- [ \[\]]()
+- [VSCode \[Unity\]](https://code.visualstudio.com/Docs/runtimes/unity)
 
 
 # Docs
