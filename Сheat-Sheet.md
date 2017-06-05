@@ -75,12 +75,9 @@
 - [Indie Game Jams](http://www.indiegamejams.com/)
 
 
-# Books
+# Books & Education
 - [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
-
-
-# Education
-- [edX](http://edx.org) [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3)
+- [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) | [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3)
 
 
 # Coding Games
