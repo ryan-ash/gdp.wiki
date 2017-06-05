@@ -13,6 +13,8 @@
 - [Design Club \[Extra Credits\]](https://www.youtube.com/playlist?list=PLhyKYa0YJ_5CH8BA8XcqReieXLFf4afI0)
 - [Mark Brown](https://www.youtube.com/user/McBacon1337)
 - [Using YouTube to Market Your Indie Game \[NorthernLion\]](http://gdcvault.com/play/1020499/Using-YouTube-to-Market-Your)
+- [The Stanley Parable "Raphael Trailer"](https://www.youtube.com/watch?v=AZ-IcS7mRSk)
+- [Game Loading: Rise of the Indies \[StudioBento\]](http://store.steampowered.com/app/357460/)
 
 
 # Must Read
@@ -24,10 +26,13 @@
 - [How to Write Killer Game Descriptions that Sell \[Black Shell Media\]](http://blackshellmedia.com/2016/07/write-killer-game-descriptions-sell/)
 - [Should you quit your job to go make video games? \[Kotaku\]](http://kotaku.com/should-you-quit-your-job-to-go-make-video-games-1784046321)
 - [DX12, Vulkan, Mega-Textures, PBR, Global Illumination & more \[id Software\]](http://www.dsogaming.com/interviews/id-software-tech-interview-dx12-vulkan-mega-textures-pbr-global-illumination-more/)
+- [Pathologic HD And Preserving Madness \[Ice Pick Lodge\]](https://www.rockpapershotgun.com/2016/07/28/interview-ice-pick-lodge-on-pathologic-hd-and-preserving-madness/)
+- [The Strange Log \[\@TheDiscoPony\]](https://twitter.com/TheStrangeLog)
+- [Davey Wreden \[1\]](http://www.galactic-cafe.com/projects/byrdr-mystery/) [\[2\]](http://www.galactic-cafe.com/2014/02/game-of-the-year/) [\[3\]](http://www.galactic-cafe.com/gcgames/pleasure.html)
 
 
 # Post-mortem
-- [Gurgamoth](http://www.gamasutra.com/blogs/PatrickMorgan/20160217/265915/Gurgamoth_Lessons_in_Iterative_Game_Development.php)
+- [Gurgamoth \[Patrick Morgan\]](http://www.gamasutra.com/blogs/PatrickMorgan/20160217/265915/Gurgamoth_Lessons_in_Iterative_Game_Development.php)
 - [SteamWorld Dig \[Brjann Sigurgeirsson\]](https://www.youtube.com/watch?v=-O-Xii7mbis)
 
 
@@ -36,6 +41,7 @@
 - [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
 - [Destiny \[Bungie\] \[1\]](https://www.youtube.com/watch?v=D5-P9emLQrI) [\[2\]](https://youtu.be/UU92a5pKV6k)
 - [Doom 2016 \[id\] \[1\]](https://www.youtube.com/watch?v=ua-f0ypVbPA) [\[2\]](https://www.youtube.com/watch?v=1g-7-dFXOUU)
+- [The Witcher \[CD Project Red\] \[1\]](https://www.youtube.com/watch?v=SdYSRkXqhyk) [\[2\]](https://archive.org/details/GDC2013Tomaszkiewicz) [\[3\]](https://www.youtube.com/watch?v=d3L-Aq1njDk&list=PLpUz0OAXtJE4gFtCWLChGVzhGvIGRFY2R&index=1) [\[4\]](https://www.youtube.com/watch?v=pzvkB3w1qXQ) [\[5\]](https://www.youtube.com/watch?v=moW8-MXjivs) [\[6\]](http://80.lv/articles/world-building-of-witcher-3/)
 
 
 # Dev Stream
@@ -49,6 +55,7 @@
 - [KDI \[ru\]](http://kdicast.com)
 - [Another Castle \[en\]](http://www.another-castle.org/)
 - [Matt Chat \[en\]](https://www.youtube.com/user/blacklily8/videos?flow=grid&view=0&sort=p)
+- [Total Bisсuit \[en\]](https://t.me/gamedevporn/171)
 
 
 # Topics
@@ -56,9 +63,12 @@
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
 - [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/)
 - [WebGL \[1\]](http://threejs.org/)
+- [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[ru\/en\] \[1\]](https://t.me/gamedevporn/155) [\[2\]](https://t.me/gamedevporn/157) [\[3\]](https://t.me/gamedevporn/158) [\[4\]](https://goo.gl/JIZBpK)
+- [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[en\] \[1\]](https://www.youtube.com/watch?v=qp0HIF3SfI4) [\[2\]](https://www.youtube.com/watch?v=3SVqbM9Nw7Q) [\[3\]](https://goo.gl/JIZBpK)
+- [TRIZ \[ru\]](https://t.me/gamedevporn/177)
 
 
-# Job Hunting
+# Job Hunting & Events
 - [SUPERHOT TEAM \[Lodz, Poland\]](http://superhotgame.com/jobs/)
 - [Game Dev Map](http://www.gamedevmap.com/)
 - [Gameconfs](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
@@ -69,7 +79,13 @@
 - [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
 
 
+# Education
+- [edX](http://edx.org) [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3)
+
+
 # Coding Games
+- [Pony Island \[Steam\]](http://store.steampowered.com/app/405640/Pony_Island/) [\[codes\]](https://t.me/gamedevporn/135)
+- [The Stanley Parable \[Steam\]](http://store.steampowered.com/app/221910/) \/ [The Beginner's Guide \[Steam\]](http://store.steampowered.com/app/303210/)
 
 
 # Tools
@@ -77,6 +93,7 @@
 - [VSCode \[C#\/...\]](https://code.visualstudio.com/Docs/runtimes/unity)
 - [JetBrains Rider \[C#\]](https://www.jetbrains.com/rider/)
 - [Vlambeer Toolkit](http://www.vlambeer.com/toolkit/)
+- [Font Awesome \[Unity\]](https://t.me/gamedevporn/180)
 
 
 # Platforms
