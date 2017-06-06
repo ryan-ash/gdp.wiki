@@ -4,8 +4,6 @@
 - [Math for game developers \[Jorge Rodrigues\]](https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My)
 - [Doom WASN'T 3D! \[The Game Theorists\]](https://www.youtube.com/watch?v=zb6Eo1D6VW8)
 - [Agile estimation](https://www.youtube.com/watch?v=sCCUEtjCpCs)
-- [DevGAMM](https://www.youtube.com/user/flashgamm/videos?sort=p&view=0&flow=grid)
-- [GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ/videos?flow=grid&view=0&sort=p)
 - [Blueprints essentials \[UE4\]](https://www.youtube.com/playlist?list=PLZlv_N0_O1ga2b_ZaJoaR5dLHOFw4-MMl)
 - [Revolution 1979 - How to Make a Documentary Game \[Extra Credits\]](https://www.youtube.com/watch?v=36ITttm6-KE)
 - [Indie game basics \[Rami\]](https://www.youtube.com/watch?v=o7KSbdIEA0U)
@@ -15,6 +13,8 @@
 - [Using YouTube to Market Your Indie Game \[NorthernLion\]](http://gdcvault.com/play/1020499/Using-YouTube-to-Market-Your)
 - [The Stanley Parable "Raphael Trailer"](https://www.youtube.com/watch?v=AZ-IcS7mRSk)
 - [Game Loading: Rise of the Indies \[StudioBento\]](http://store.steampowered.com/app/357460/)
+- [The Myth of the Genius Programmer \[Google\]](https://youtu.be/0SARbwvhupQ)
+- [Kurzgesagt](https://t.me/gamedevporn/281)
 
 
 # Must Read
@@ -42,6 +42,7 @@
 - [Destiny \[Bungie\] \[1\]](https://www.youtube.com/watch?v=D5-P9emLQrI) [\[2\]](https://youtu.be/UU92a5pKV6k)
 - [Doom 2016 \[id\] \[1\]](https://www.youtube.com/watch?v=ua-f0ypVbPA) [\[2\]](https://www.youtube.com/watch?v=1g-7-dFXOUU)
 - [The Witcher \[CD Project Red\] \[1\]](https://www.youtube.com/watch?v=SdYSRkXqhyk) [\[2\]](https://archive.org/details/GDC2013Tomaszkiewicz) [\[3\]](https://www.youtube.com/watch?v=d3L-Aq1njDk&list=PLpUz0OAXtJE4gFtCWLChGVzhGvIGRFY2R&index=1) [\[4\]](https://www.youtube.com/watch?v=pzvkB3w1qXQ) [\[5\]](https://www.youtube.com/watch?v=moW8-MXjivs) [\[6\]](http://80.lv/articles/world-building-of-witcher-3/)
+- [SUPERHOT \[SUPERHOT team\]](https://superhotgame.com/news/)
 
 
 # Dev Stream
@@ -56,6 +57,7 @@
 - [Another Castle \[en\]](http://www.another-castle.org/)
 - [Matt Chat \[en\]](https://www.youtube.com/user/blacklily8/videos?flow=grid&view=0&sort=p)
 - [Total Bisсuit \[en\]](https://t.me/gamedevporn/171)
+- [Jolt Cast \[en\]](https://www.youtube.com/playlist?list=PLbibdq_9R9TFF_wj7K8egeMUWXxQ9IGgF)
 
 
 # Topics
@@ -66,23 +68,32 @@
 - [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[ru\/en\] \[1\]](https://t.me/gamedevporn/155) [\[2\]](https://t.me/gamedevporn/157) [\[3\]](https://t.me/gamedevporn/158) [\[4\]](https://goo.gl/JIZBpK)
 - [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[en\] \[1\]](https://www.youtube.com/watch?v=qp0HIF3SfI4) [\[2\]](https://www.youtube.com/watch?v=3SVqbM9Nw7Q) [\[3\]](https://goo.gl/JIZBpK)
 - [TRIZ \[ru\]](https://t.me/gamedevporn/177)
+- [git \[en\]](http://rogerdudler.github.io/git-guide/)
 
 
-# Job Hunting & Events
+# Job Hunting, Funding & Events
 - [SUPERHOT TEAM \[Lodz, Poland\]](http://superhotgame.com/jobs/)
 - [Game Dev Map](http://www.gamedevmap.com/)
 - [Gameconfs](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
 - [Indie Game Jams](http://www.indiegamejams.com/)
+- [Publishers](http://publisherwanted.com/publishers/)
+- [Gamkedo Club \[online dev teams\]](http://gamkedo.club/)
+- [Game Dev Slack](https://gamedevslack.herokuapp.com/)
 
 
 # Books & Education
 - [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
-- [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) | [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3)
+- [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3) [\[3\]](https://www.edx.org/course/gameplay-programming-video-game-ritx-game105x) [\[VR\]](https://www.edx.org/course/how-virtual-reality-vr-works-uc-san-diegox-cse165x) [\[Game Design\] \[1\]](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x) [\[2\]](https://www.edx.org/course/video-game-design-balance-ritx-game102x) [\[Animation\]](https://www.edx.org/course/animation-cgi-motion-columbiax-csmm-104x-0) [\[History\]](https://www.edx.org/course/video-game-design-history-ritx-game101x-0)
+- [DevGAMM](https://www.youtube.com/user/flashgamm/videos?sort=p&view=0&flow=grid)
+- [GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ/videos?flow=grid&view=0&sort=p)
+- [GameJolt Devlogs](http://gamejolt.com/devlogs)
 
 
-# Coding Games
+# Dev Games
 - [Pony Island \[Steam\]](http://store.steampowered.com/app/405640/Pony_Island/) [\[codes\]](https://t.me/gamedevporn/135)
 - [The Stanley Parable \[Steam\]](http://store.steampowered.com/app/221910/) \/ [The Beginner's Guide \[Steam\]](http://store.steampowered.com/app/303210/)
+- [Regex Golf](http://regex.alf.nu/)
+- [CodinGame](https://www.codingame.com/)
 
 
 # Tools
@@ -91,11 +102,22 @@
 - [JetBrains Rider \[C#\]](https://www.jetbrains.com/rider/)
 - [Vlambeer Toolkit](http://www.vlambeer.com/toolkit/)
 - [Font Awesome \[Unity\]](https://t.me/gamedevporn/180)
+- [Shadron](http://www.arteryengine.com/shadron/)
+- [Contact Books](http://neoprofessor.com/e-books/)
 
 
-# Platforms
+# Platforms & Engines
+- [Unity \[free\]](https://unity3d.com/)
+- [UE4 \[free\]](https://www.unrealengine.com/what-is-unreal-engine-4)
+- [Defold \[free\]](https://www.defold.com/)
+- [GameMaker Studio 2 \[free\]](https://www.yoyogames.com/gamemaker)
+- [CryEngine \[free\]](https://www.cryengine.com/)
+- [Lumberyard \[free\]](https://aws.amazon.com/lumberyard/)
 - [Bloxels \[$50\]](https://www.vat19.com/item/bloxels-make-your-own-video-game)
 - [Sifteo Cubes \[$250-350\]](https://t.me/gamedevporn/96)
+- [PICO-8 \[$15\]](https://www.lexaloffle.com/pico-8.php)
+- [Voxatron \[$20\]](https://www.lexaloffle.com/voxatron.php)
+- [Omega2 \[$5\]](https://www.indiegogo.com/projects/omega2-5-linux-computer-with-wi-fi-made-for-iot#/)
 
 
 # Docs
