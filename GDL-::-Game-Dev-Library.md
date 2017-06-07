@@ -1,4 +1,4 @@
-# To Watch
+# Worth Watching
 - [The art of screenshake \[Vlambeer\] \[JW\]](https://youtu.be/AJdEqssNZ-U)
 - [Juice it or lose it \[grapefrukt\]](https://www.youtube.com/watch?v=Fy0aCDmgnxg)
 - [Math for game developers \[Jorge Rodrigues\]](https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My)
@@ -36,7 +36,7 @@
 - [Virtual Reality in 2016 from Valve’s point of view \[Chet Faliszek\]](https://youtu.be/7f9sjBRcXaM)
 
 
-# To Read
+# Worth Reading
 - [A programmer's guide to creating art for your game](http://www.gamefromscratch.com/post/2013/06/11/Creating-art-for-your-game-when-you-are-a-programmer.aspx)
 - [The Big List Of Sound And Music Creation Software](http://www.pixelprospector.com/the-big-list-of-sound-and-music-creation-software/)
 - [Working with Voxels in Gamedev](https://80.lv/articles/working-with-voxels-in-gamedev/)
@@ -48,7 +48,7 @@
 - [Pathologic HD And Preserving Madness \[Ice Pick Lodge\]](https://www.rockpapershotgun.com/2016/07/28/interview-ice-pick-lodge-on-pathologic-hd-and-preserving-madness/)
 - [The Strange Log \[\@TheDiscoPony\]](https://twitter.com/TheStrangeLog)
 - [Davey Wreden \[1\]](http://www.galactic-cafe.com/projects/byrdr-mystery/) [\[2\]](http://www.galactic-cafe.com/2014/02/game-of-the-year/) [\[3\]](http://www.galactic-cafe.com/gcgames/pleasure.html)
-- [What does it really cost to open an indie studio? All your money, most of your life \[Guillaume Boucher-Vidal\]](https://www.polygon.com/2014/7/31/5949433/the-cost-of-a-game-studio)
+- [What does it really cost to open an indie studio? \[Guillaume Boucher-Vidal\]](https://www.polygon.com/2014/7/31/5949433/the-cost-of-a-game-studio)
 - [The Rise of Game Neuroeconomics \[Ramin Shokrizade\]](http://www.gamasutra.com/blogs/RaminShokrizade/20141202/230756/The_Rise_of_Game_Neuroeconomics.php) [\[ru\]](http://aushestov.ru/%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC-%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B8/)
 - [How level designers make us feel smart \[PC Gamer\]](http://www.pcgamer.com/how-level-designers-make-us-feel-smart/)
 - [The Best Candidate is a Lie \[Brie Code\]](http://www.gamesindustry.biz/articles/2017-02-14-the-best-candidate-is-a-lie)
