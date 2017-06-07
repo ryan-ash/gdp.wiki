@@ -12,4 +12,4 @@
 [<<< Tools](https://github.com/ryan-ash/gdp/wiki/GDL-::-Tools)\
 [<<< Topics](https://github.com/ryan-ash/gdp/wiki/GDL-::-Topics)\
 [<<< Worth Reading](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Reading)\
-[<<< Worth Watching](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Watching)\
+[<<< Worth Watching](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Watching)
