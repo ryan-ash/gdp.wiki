@@ -1,3 +1,19 @@
+[< Home](https://github.com/ryan-ash/gdp/wiki)\
+[< GDL : Game Dev Library](https://github.com/ryan-ash/gdp/wiki/GDL-:-Game-Dev-Library)\
+[<<< Books & Education](https://github.com/ryan-ash/gdp/wiki/GDL-::-Books-&-Education)\
+`>>> Dev Diary : You Are Here`\
+[<<< Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
+[<<< Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
+[<<< Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[<<< Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
+[<<< Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
+[<<< Post mortem](https://github.com/ryan-ash/gdp/wiki/GDL-::-Post-mortem)\
+[<<< Pre production](https://github.com/ryan-ash/gdp/wiki/GDL-::-Pre-production)\
+[<<< Tools](https://github.com/ryan-ash/gdp/wiki/GDL-::-Tools)\
+[<<< Topics](https://github.com/ryan-ash/gdp/wiki/GDL-::-Topics)\
+[<<< Worth Reading](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Reading)\
+[<<< Worth Watching](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Watching)\
+
 - [Devlogs at GameJolt](http://gamejolt.com/devlogs)
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
 - [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
