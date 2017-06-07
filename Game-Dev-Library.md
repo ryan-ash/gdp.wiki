@@ -28,7 +28,7 @@
 - [Defining Depth \[Turbo Button\]](https://youtu.be/VxRxh8Ka5H8)
 - [Mechanically Speaking: Shooting in First Person \[game array\]](https://youtu.be/13iMO9s-q0c)
 - [Scheduled multiplayer \[Mr Wendal\]](https://www.youtube.com/watch?v=u-sbypLOjZM)
-- [Flow Theory \[What's With Games\]](https://youtu.be/KvD0dSPMLoA) [\[2\]](https://t.me/gamedevporn/464)
+- [Flow Theory \[What's With Games\] \[1\]](https://youtu.be/KvD0dSPMLoA) [\[2\]](https://t.me/gamedevporn/464)
 - [Orthogonal Unit Design \[Harvey Smith\]](http://www.gdcvault.com/play/1022697/Orthogonal-Unit)
 - [Why Do Nintendo Games Look Like That? \[PBS Idea Channel\]](https://www.youtube.com/watch?v=07D_MhRsb5w)
 - [Total Annihilation – 20 years later \[Chris Taylor\]](https://youtu.be/NAQ3N6bRIRk)
