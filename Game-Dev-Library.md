@@ -47,7 +47,7 @@
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
 - [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
 - [Destiny \[Bungie\] \[1\]](https://www.youtube.com/watch?v=D5-P9emLQrI) [\[2\]](https://youtu.be/UU92a5pKV6k)
-- [Doom 2016 \[id\] \[1\]](https://www.youtube.com/watch?v=ua-f0ypVbPA) [\[2\]](https://www.youtube.com/watch?v=1g-7-dFXOUU)
+- [Doom 2016 \[id\] \[1\]](https://www.youtube.com/watch?v=ua-f0ypVbPA) [\[2\]](https://www.youtube.com/watch?v=1g-7-dFXOUU) [\[3\]](http://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)
 - [The Witcher \[CD Project Red\] \[1\]](https://www.youtube.com/watch?v=SdYSRkXqhyk) [\[2\]](https://archive.org/details/GDC2013Tomaszkiewicz) [\[3\]](https://www.youtube.com/watch?v=d3L-Aq1njDk&list=PLpUz0OAXtJE4gFtCWLChGVzhGvIGRFY2R&index=1) [\[4\]](https://www.youtube.com/watch?v=pzvkB3w1qXQ) [\[5\]](https://www.youtube.com/watch?v=moW8-MXjivs) [\[6\]](http://80.lv/articles/world-building-of-witcher-3/)
 - [SUPERHOT \[SUPERHOT team\]](https://superhotgame.com/news/)
 
@@ -97,6 +97,7 @@
 - [DevGAMM](https://www.youtube.com/user/flashgamm/videos?sort=p&view=0&flow=grid)
 - [GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ/videos?flow=grid&view=0&sort=p)
 - [Nature of Code](http://natureofcode.com/book/)
+- [Critical Path Project](http://www.criticalpathproject.com/)
 
 
 # Dev Games
@@ -104,6 +105,8 @@
 - [The Stanley Parable \[Steam\]](http://store.steampowered.com/app/221910/) \/ [The Beginner's Guide \[Steam\]](http://store.steampowered.com/app/303210/)
 - [Regex Golf](http://regex.alf.nu/)
 - [CodinGame](https://www.codingame.com/)
+- [Untrusted](http://alexnisnevich.github.io/untrusted/)
+- [TIS-100 \[Steam\]](http://store.steampowered.com/app/370360/TIS100/)
 
 
 # Tools
