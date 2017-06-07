@@ -1,3 +1,8 @@
+---
+
+# Game Dev Library
+
+## Worth Watching
 - [The art of screenshake \[Vlambeer\] \[JW\]](https://youtu.be/AJdEqssNZ-U)
 - [Juice it or lose it \[grapefrukt\]](https://www.youtube.com/watch?v=Fy0aCDmgnxg)
 - [Math for game developers \[Jorge Rodrigues\]](https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My)
