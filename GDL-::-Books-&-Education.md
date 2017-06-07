@@ -16,6 +16,9 @@
 
 ---
 
+# Game Dev Library
+
+## Books & Education
 - [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
 - [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3) [\[3\]](https://www.edx.org/course/gameplay-programming-video-game-ritx-game105x) [\[VR\]](https://www.edx.org/course/how-virtual-reality-vr-works-uc-san-diegox-cse165x) [\[Game Design\] \[1\]](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x) [\[2\]](https://www.edx.org/course/video-game-design-balance-ritx-game102x) [\[Animation\]](https://www.edx.org/course/animation-cgi-motion-columbiax-csmm-104x-0) [\[History\]](https://www.edx.org/course/video-game-design-history-ritx-game101x-0)
 - [DevGAMM](https://www.youtube.com/user/flashgamm/videos?sort=p&view=0&flow=grid)
