@@ -14,6 +14,11 @@
 [<<< Worth Reading](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Reading)\
 [<<< Worth Watching](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Watching)\
 
+---
+
+# Game Dev Library
+
+## Dev Diary
 - [Devlogs at GameJolt](http://gamejolt.com/devlogs)
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
 - [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
