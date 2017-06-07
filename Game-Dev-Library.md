@@ -180,7 +180,7 @@
 - [CryEngine \[free\]](https://www.cryengine.com/)
 - [Lumberyard \[free\]](https://aws.amazon.com/lumberyard/)
 - [id Tech \[free\]](https://t.me/gamedevporn/469)
-- [Ink \[free\]](http://www.inklestudios.com/ink/) [\[2\]](https://www.youtube.com/watch?v=KYBf6Ko1I2k)
+- [Ink \[free\] \[1\]](http://www.inklestudios.com/ink/) [\[2\]](https://www.youtube.com/watch?v=KYBf6Ko1I2k)
 - [Construct 2 \[free\]](https://www.scirra.com/construct2)
 - [MonoGame \[free\]](http://www.monogame.net/)
 - [Xenko \[free\]](https://xenko.com/)
