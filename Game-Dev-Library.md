@@ -15,7 +15,7 @@
 - [Game Loading: Rise of the Indies \[StudioBento\]](http://store.steampowered.com/app/357460/)
 - [The Myth of the Genius Programmer \[Google\]](https://youtu.be/0SARbwvhupQ)
 - [Kurzgesagt](https://t.me/gamedevporn/281)
-- [Overwatch Game Design \[Extra Credits\]](https://youtu.be/4DynhzEQtog) [\[2\]](https://youtu.be/NEpeGSFQ1tM)
+- [Overwatch Game Design \[Extra Credits\] \[1\]](https://youtu.be/4DynhzEQtog) [\[2\]](https://youtu.be/NEpeGSFQ1tM)
 - [Pay for Pleasure, Not Pain \[Greg Costikyan\]](https://www.youtube.com/watch?v=swNAalXPv3U)
 - [Retro Games \[Digital Foundry\]](https://www.youtube.com/playlist?list=PLY9cZ8nX4xmlpd1RE8_toocbU9cND7U-A)
 - [GAME OVERTHINKER \[Movie Bob\]](https://www.youtube.com/playlist?list=PL1WoYVvJ35Xq_Uor-To5I6FC9cXLlXud7)
