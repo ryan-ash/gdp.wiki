@@ -1,3 +1,19 @@
+[< Home](https://github.com/ryan-ash/gdp/wiki)\
+`> GDL : You Are Here`\
+[<<< Books & Education](https://github.com/ryan-ash/gdp/wiki/GDL-::-Books-&-Education)\
+[<<< Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
+[<<< Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
+[<<< Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
+[<<< Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[<<< Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
+[<<< Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
+[<<< Post mortem](https://github.com/ryan-ash/gdp/wiki/GDL-::-Post-mortem)\
+[<<< Pre production](https://github.com/ryan-ash/gdp/wiki/GDL-::-Pre-production)\
+[<<< Tools](https://github.com/ryan-ash/gdp/wiki/GDL-::-Tools)\
+[<<< Topics](https://github.com/ryan-ash/gdp/wiki/GDL-::-Topics)\
+[<<< Worth Reading](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Reading)\
+[<<< Worth Watching](https://github.com/ryan-ash/gdp/wiki/GDL-::-Worth-Watching)\
+
 # Books & Education
 - [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
 - [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3) [\[3\]](https://www.edx.org/course/gameplay-programming-video-game-ritx-game105x) [\[VR\]](https://www.edx.org/course/how-virtual-reality-vr-works-uc-san-diegox-cse165x) [\[Game Design\] \[1\]](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x) [\[2\]](https://www.edx.org/course/video-game-design-balance-ritx-game102x) [\[Animation\]](https://www.edx.org/course/animation-cgi-motion-columbiax-csmm-104x-0) [\[History\]](https://www.edx.org/course/video-game-design-history-ritx-game101x-0)
