@@ -1,3 +1,8 @@
+---
+
+# Game Dev Library
+
+## Topics
 - [Optimization \[Unity\]](https://t.me/gamedevporn/21)
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
 - [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc)
