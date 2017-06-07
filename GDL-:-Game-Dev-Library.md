@@ -16,7 +16,9 @@
 
 ---
 
-# Books & Education
+# Game Dev Library
+
+## Books & Education
 - [Game Programming Patterns \[en\]](http://gameprogrammingpatterns.com/) [\[ru\]](http://live13.livejournal.com/462582.html)
 - [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3) [\[3\]](https://www.edx.org/course/gameplay-programming-video-game-ritx-game105x) [\[VR\]](https://www.edx.org/course/how-virtual-reality-vr-works-uc-san-diegox-cse165x) [\[Game Design\] \[1\]](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x) [\[2\]](https://www.edx.org/course/video-game-design-balance-ritx-game102x) [\[Animation\]](https://www.edx.org/course/animation-cgi-motion-columbiax-csmm-104x-0) [\[History\]](https://www.edx.org/course/video-game-design-history-ritx-game101x-0)
 - [DevGAMM](https://www.youtube.com/user/flashgamm/videos?sort=p&view=0&flow=grid)
@@ -29,7 +31,7 @@
 - [Console Wars](https://www.amazon.com/Console-Wars-Nintendo-Defined-Generation/dp/0062276700)
 
 
-# Dev Diary
+## Dev Diary
 - [Devlogs at GameJolt](http://gamejolt.com/devlogs)
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
 - [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
@@ -42,7 +44,7 @@
 - [Skyrim \[Bethesda\]](https://www.youtube.com/watch?v=gX1qAxc_OX0)
 
 
-# Dev Games
+## Dev Games
 - [Pony Island \[Steam\]](http://store.steampowered.com/app/405640/Pony_Island/) [\[codes\]](https://t.me/gamedevporn/135)
 - [The Stanley Parable \[Steam\]](http://store.steampowered.com/app/221910/) \/ [The Beginner's Guide \[Steam\]](http://store.steampowered.com/app/303210/)
 - [Regex Golf](http://regex.alf.nu/)
@@ -52,7 +54,7 @@
 - [Pixel Art Academy](https://pixelart.academy)
 
 
-# Dev Stream
+## Dev Stream
 - [xra \[Memory of a Broken Dimension\]](https://www.twitch.tv/xra_)
 - [WilliamChyr \[Manifold Garden\]](https://www.twitch.tv/williamchyr)
 - [Rami \[Nuclear Throne\]](https://www.twitch.tv/tha_rami)
@@ -60,7 +62,7 @@
 - [Boss Key \[LawBreakers\]](https://www.twitch.tv/bosskeyproductions)
 
 
-# Jobs & Events
+## Jobs & Events
 - [SUPERHOT TEAM \[Lodz, Poland\]](http://superhotgame.com/jobs/)
 - [Game Dev Map](http://www.gamedevmap.com/)
 - [Gameconfs \[1\]](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
@@ -72,7 +74,7 @@
 - [GDP Chat \[ru\]](https://t.me/gamedevliveshow)
 
 
-# Platforms & Engines
+## Platforms & Engines
 - [Unity \[free\]](https://unity3d.com/)
 - [UE4 \[free\]](https://www.unrealengine.com/what-is-unreal-engine-4)
 - [Defold \[free\]](https://www.defold.com/)
@@ -93,7 +95,7 @@
 - [Xbox Live \[free\]](https://developer.microsoft.com/en-us/games/xbox/xboxlive/creator)
 
 
-# Podcast
+## Podcast
 - [KDI \[ru\]](http://kdicast.com)
 - [Another Castle](http://www.another-castle.org/)
 - [Matt Chat](https://www.youtube.com/user/blacklily8/videos?flow=grid&view=0&sort=p)
@@ -103,7 +105,7 @@
 - [The Debug Log](http://thedebuglog.com/)
 
 
-# Post-mortem
+## Post-mortem
 - [Gurgamoth \[Patrick Morgan\]](http://www.gamasutra.com/blogs/PatrickMorgan/20160217/265915/Gurgamoth_Lessons_in_Iterative_Game_Development.php)
 - [SteamWorld Dig \[Brjann Sigurgeirsson\]](https://www.youtube.com/watch?v=-O-Xii7mbis)
 - [CodinGame](https://www.codingame.com/blog/how-did-codingame-survive-reddit-hug-of/)
@@ -115,12 +117,12 @@
 - [Deus Ex \[Warren Spector\]](https://www.youtube.com/watch?v=tffX3VljTtI)
 
 
-# Pre-production
+## Pre-production
 - [Deus Ex](https://www.reddit.com/r/Games/comments/5crvld/full_dx1_design_doc_with_annotations_by_warren/)
 - [Planescape: Torment](https://www.rpgwatch.com/files/Files/00-0208/Torment_Vision_Statement_1997.pdf)
 
 
-# Tools
+## Tools
 - [LeanTween \[Unity\]](https://www.assetstore.unity3d.com/en/#!/content/3595)
 - [VSCode \[C#\/...\]](https://code.visualstudio.com/Docs/runtimes/unity)
 - [JetBrains Rider \[C#\]](https://www.jetbrains.com/rider/)
@@ -131,7 +133,7 @@
 - [Habrahabr Game Dev Link Archive](https://habrahabr.ru/company/miip/blog/313326/)
 
 
-# Topics
+## Topics
 - [Optimization \[Unity\]](https://t.me/gamedevporn/21)
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
 - [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc)
@@ -151,7 +153,7 @@
 - [Animation](https://youtu.be/pEWCTWVkNyg)
 
 
-# Worth Reading
+## Worth Reading
 - [A programmer's guide to creating art for your game](http://www.gamefromscratch.com/post/2013/06/11/Creating-art-for-your-game-when-you-are-a-programmer.aspx)
 - [The Big List Of Sound And Music Creation Software](http://www.pixelprospector.com/the-big-list-of-sound-and-music-creation-software/)
 - [Working with Voxels in Gamedev](https://80.lv/articles/working-with-voxels-in-gamedev/)
@@ -173,7 +175,7 @@
 - [Street Fighter Artist's Guide \[Capcom\]](http://bit.ly/2n9z0CN)
 
 
-# Worth Watching
+## Worth Watching
 - [The art of screenshake \[Vlambeer\] \[JW\]](https://youtu.be/AJdEqssNZ-U)
 - [Juice it or lose it \[grapefrukt\]](https://www.youtube.com/watch?v=Fy0aCDmgnxg)
 - [Math for game developers \[Jorge Rodrigues\]](https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My)
