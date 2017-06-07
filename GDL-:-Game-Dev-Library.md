@@ -1,5 +1,5 @@
 [< Home](https://github.com/ryan-ash/gdp/wiki)\
-`> GDL : You Are Here`\
+`> GDL : Game Dev Library`\
 [<<< Books & Education](https://github.com/ryan-ash/gdp/wiki/GDL-::-Books-&-Education)\
 [<<< Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [<<< Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
