@@ -15,6 +15,8 @@
 - [Game Loading: Rise of the Indies \[StudioBento\]](http://store.steampowered.com/app/357460/)
 - [The Myth of the Genius Programmer \[Google\]](https://youtu.be/0SARbwvhupQ)
 - [Kurzgesagt](https://t.me/gamedevporn/281)
+- [Overwatch Game Design \[Extra Credits\]](https://youtu.be/4DynhzEQtog) [\[2\]](https://youtu.be/NEpeGSFQ1tM)
+- [Pay for Pleasure, Not Pain \[Greg Costikyan\]](https://www.youtube.com/watch?v=swNAalXPv3U)
 
 
 # Must Read
@@ -29,14 +31,19 @@
 - [Pathologic HD And Preserving Madness \[Ice Pick Lodge\]](https://www.rockpapershotgun.com/2016/07/28/interview-ice-pick-lodge-on-pathologic-hd-and-preserving-madness/)
 - [The Strange Log \[\@TheDiscoPony\]](https://twitter.com/TheStrangeLog)
 - [Davey Wreden \[1\]](http://www.galactic-cafe.com/projects/byrdr-mystery/) [\[2\]](http://www.galactic-cafe.com/2014/02/game-of-the-year/) [\[3\]](http://www.galactic-cafe.com/gcgames/pleasure.html)
+- [What does it really cost to open an indie studio? All your money, most of your life \[Guillaume Boucher-Vidal\]](https://www.polygon.com/2014/7/31/5949433/the-cost-of-a-game-studio)
+- [The Rise of Game Neuroeconomics \[Ramin Shokrizade\]](http://www.gamasutra.com/blogs/RaminShokrizade/20141202/230756/The_Rise_of_Game_Neuroeconomics.php) [\[ru\]](http://aushestov.ru/%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC-%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B8/)
 
 
 # Post-mortem
 - [Gurgamoth \[Patrick Morgan\]](http://www.gamasutra.com/blogs/PatrickMorgan/20160217/265915/Gurgamoth_Lessons_in_Iterative_Game_Development.php)
 - [SteamWorld Dig \[Brjann Sigurgeirsson\]](https://www.youtube.com/watch?v=-O-Xii7mbis)
+- [CodinGame](https://www.codingame.com/blog/how-did-codingame-survive-reddit-hug-of/)
+- [Hearthstone \[Derek Sakamoto\]](https://www.youtube.com/watch?v=axkPXCNjOh8)
 
 
 # Dev Diary
+- [Devlogs at GameJolt](http://gamejolt.com/devlogs)
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
 - [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
 - [Destiny \[Bungie\] \[1\]](https://www.youtube.com/watch?v=D5-P9emLQrI) [\[2\]](https://youtu.be/UU92a5pKV6k)
@@ -56,25 +63,28 @@
 - [KDI \[ru\]](http://kdicast.com)
 - [Another Castle \[en\]](http://www.another-castle.org/)
 - [Matt Chat \[en\]](https://www.youtube.com/user/blacklily8/videos?flow=grid&view=0&sort=p)
-- [Total Bisсuit \[en\]](https://t.me/gamedevporn/171)
+- [Total Bisсuit \[en\] \[1\]](https://t.me/gamedevporn/171) [\[2\]](https://www.youtube.com/watch?v=E4tNoVHr5iI)
 - [Jolt Cast \[en\]](https://www.youtube.com/playlist?list=PLbibdq_9R9TFF_wj7K8egeMUWXxQ9IGgF)
 
 
 # Topics
 - [Optimization \[Unity\]](https://t.me/gamedevporn/21)
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
-- [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/)
+- [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q)
 - [WebGL \[1\]](http://threejs.org/)
 - [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[ru\/en\] \[1\]](https://t.me/gamedevporn/155) [\[2\]](https://t.me/gamedevporn/157) [\[3\]](https://t.me/gamedevporn/158) [\[4\]](https://goo.gl/JIZBpK)
 - [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[en\] \[1\]](https://www.youtube.com/watch?v=qp0HIF3SfI4) [\[2\]](https://www.youtube.com/watch?v=3SVqbM9Nw7Q) [\[3\]](https://goo.gl/JIZBpK)
 - [TRIZ \[ru\]](https://t.me/gamedevporn/177)
-- [git \[en\]](http://rogerdudler.github.io/git-guide/)
+- [git](http://rogerdudler.github.io/git-guide/)
+- [DX12 & Vulkan](https://youtu.be/r0fgEVEgK_k)
+- [Pixels & Voxels](https://medium.com/retronator-magazine/pixels-and-voxels-the-long-answer-5889ecc18190)
+- [Unity Editor Scripting](https://www.youtube.com/playlist?list=PL4CCSwmU04MiCnps1DRmwIEEH7gP9X3qq)
 
 
 # Job Hunting, Funding & Events
 - [SUPERHOT TEAM \[Lodz, Poland\]](http://superhotgame.com/jobs/)
 - [Game Dev Map](http://www.gamedevmap.com/)
-- [Gameconfs](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
+- [Gameconfs \[1\]](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
 - [Indie Game Jams](http://www.indiegamejams.com/)
 - [Publishers](http://publisherwanted.com/publishers/)
 - [Gamkedo Club \[online dev teams\]](http://gamkedo.club/)
@@ -86,7 +96,7 @@
 - [edX](http://edx.org) :: [\[AI\]](https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x) [\[Programming\] \[1\]](https://prod-edx-mktg-edit.edx.org/course/introduction-computer-science-mitx-6-00-1x-8) [\[2\]](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-3) [\[3\]](https://www.edx.org/course/gameplay-programming-video-game-ritx-game105x) [\[VR\]](https://www.edx.org/course/how-virtual-reality-vr-works-uc-san-diegox-cse165x) [\[Game Design\] \[1\]](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x) [\[2\]](https://www.edx.org/course/video-game-design-balance-ritx-game102x) [\[Animation\]](https://www.edx.org/course/animation-cgi-motion-columbiax-csmm-104x-0) [\[History\]](https://www.edx.org/course/video-game-design-history-ritx-game101x-0)
 - [DevGAMM](https://www.youtube.com/user/flashgamm/videos?sort=p&view=0&flow=grid)
 - [GDC](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ/videos?flow=grid&view=0&sort=p)
-- [GameJolt Devlogs](http://gamejolt.com/devlogs)
+- [Nature of Code](http://natureofcode.com/book/)
 
 
 # Dev Games
@@ -104,6 +114,7 @@
 - [Font Awesome \[Unity\]](https://t.me/gamedevporn/180)
 - [Shadron](http://www.arteryengine.com/shadron/)
 - [Contact Books](http://neoprofessor.com/e-books/)
+- [Habrahabr Game Dev Link Archive](https://habrahabr.ru/company/miip/blog/313326/)
 
 
 # Platforms & Engines
@@ -113,11 +124,13 @@
 - [GameMaker Studio 2 \[free\]](https://www.yoyogames.com/gamemaker)
 - [CryEngine \[free\]](https://www.cryengine.com/)
 - [Lumberyard \[free\]](https://aws.amazon.com/lumberyard/)
+- [Ink \[free\]](http://www.inklestudios.com/ink/) [\[2\]](https://www.youtube.com/watch?v=KYBf6Ko1I2k)
 - [Bloxels \[$50\]](https://www.vat19.com/item/bloxels-make-your-own-video-game)
 - [Sifteo Cubes \[$250-350\]](https://t.me/gamedevporn/96)
 - [PICO-8 \[$15\]](https://www.lexaloffle.com/pico-8.php)
 - [Voxatron \[$20\]](https://www.lexaloffle.com/voxatron.php)
 - [Omega2 \[$5\]](https://www.indiegogo.com/projects/omega2-5-linux-computer-with-wi-fi-made-for-iot#/)
+- [Telegram Gaming \[free\]](https://t.me/gamedevporn/311)
 
 
 # Docs
