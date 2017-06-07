@@ -1,3 +1,8 @@
+---
+
+# Game Dev Library
+
+## Worth Reading
 - [A programmer's guide to creating art for your game](http://www.gamefromscratch.com/post/2013/06/11/Creating-art-for-your-game-when-you-are-a-programmer.aspx)
 - [The Big List Of Sound And Music Creation Software](http://www.pixelprospector.com/the-big-list-of-sound-and-music-creation-software/)
 - [Working with Voxels in Gamedev](https://80.lv/articles/working-with-voxels-in-gamedev/)
