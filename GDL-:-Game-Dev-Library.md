@@ -174,6 +174,7 @@
 - [You don't have to suffer to make great games \[Tanya Short\]](http://www.gamesindustry.biz/articles/2017-03-01-you-dont-have-to-suffer-to-make-great-games)
 - [Retronator Magazine](https://medium.com/retronator-magazine/all-the-free-content-from-pixel-art-academy-736c8e9bfbaa#.yki0mwn4t)
 - [Street Fighter Artist's Guide \[Capcom\]](http://bit.ly/2n9z0CN)
+- [The Perfect Apology \[Rami Ismail\]](http://ramiismail.com/2017/06/the-perfect-apology/)
 
 
 ## Worth Watching
