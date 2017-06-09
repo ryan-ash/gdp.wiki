@@ -1,4 +1,4 @@
-# SUPPORT GAME DEV PORN!
+# SUPPORT [GAME DEV PORN](https://t.me/gamedevporn)!
 
 ![](https://github.com/ryan-ash/gdp/raw/master/misc/support.png)
 
