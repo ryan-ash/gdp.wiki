@@ -213,3 +213,4 @@
 - [Total Annihilation – 20 years later \[Chris Taylor\]](https://youtu.be/NAQ3N6bRIRk)
 - [Creating success on Twitch \[Jonathan Joyce\]](https://youtu.be/lIDnpLW1fTk)
 - [Virtual Reality in 2016 from Valve’s point of view \[Chet Faliszek\]](https://youtu.be/7f9sjBRcXaM)
+- [Designers Are from Saturn, Programmers Are from Uranus \[Brian Schwab\]](https://youtu.be/6b-o_-Xb50E)
