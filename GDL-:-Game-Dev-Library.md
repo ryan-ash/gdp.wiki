@@ -5,6 +5,7 @@
 [<<< Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [<<< Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
 [<<< Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[<<< Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [<<< Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [<<< Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
 [<<< Post mortem](https://github.com/ryan-ash/gdp/wiki/GDL-::-Post-mortem)\
@@ -74,6 +75,16 @@
 - [GDP Chat \[ru\]](https://t.me/gamedevliveshow)
 
 
+## Mind Mixer
+- [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[ru\/en\] \[1\]](https://t.me/gamedevporn/155) [\[2\]](https://t.me/gamedevporn/157) [\[3\]](https://t.me/gamedevporn/158) [\[4\]](https://goo.gl/JIZBpK)
+- [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[en\] \[1\]](https://www.youtube.com/watch?v=qp0HIF3SfI4) [\[2\]](https://www.youtube.com/watch?v=3SVqbM9Nw7Q) [\[3\]](https://goo.gl/JIZBpK)
+- [TRIZ \[ru\]](https://t.me/gamedevporn/177)
+- [Kurzgesagt](https://t.me/gamedevporn/281)
+- [Nuclear Fruit \[Ahoy\]](https://www.youtube.com/playlist?list=PLOQZmjD6P2Hm47oJBiqdLfmneDK0MrsfU)
+- [Elon Musk @ TED 2017](https://youtu.be/GPaYrhUZSYQ)
+- [The Hacker Wars \[Anonymous\]](https://youtu.be/ku9edEKvGuY)
+
+
 ## Platforms & Engines
 - [Unity \[free\]](https://unity3d.com/)
 - [UE4 \[free\]](https://www.unrealengine.com/what-is-unreal-engine-4)
@@ -139,9 +150,6 @@
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
 - [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc)
 - [WebGL \[1\]](http://threejs.org/)
-- [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[ru\/en\] \[1\]](https://t.me/gamedevporn/155) [\[2\]](https://t.me/gamedevporn/157) [\[3\]](https://t.me/gamedevporn/158) [\[4\]](https://goo.gl/JIZBpK)
-- [Good Business Practices \[Simon Sinek\/Robert Kegan\] \[en\] \[1\]](https://www.youtube.com/watch?v=qp0HIF3SfI4) [\[2\]](https://www.youtube.com/watch?v=3SVqbM9Nw7Q) [\[3\]](https://goo.gl/JIZBpK)
-- [TRIZ \[ru\]](https://t.me/gamedevporn/177)
 - [git](http://rogerdudler.github.io/git-guide/)
 - [DX12 & Vulkan](https://youtu.be/r0fgEVEgK_k)
 - [Pixels & Voxels](https://medium.com/retronator-magazine/pixels-and-voxels-the-long-answer-5889ecc18190)
@@ -193,17 +201,14 @@
 - [The Stanley Parable "Raphael Trailer"](https://www.youtube.com/watch?v=AZ-IcS7mRSk)
 - [Game Loading: Rise of the Indies \[StudioBento\]](http://store.steampowered.com/app/357460/)
 - [The Myth of the Genius Programmer \[Google\]](https://youtu.be/0SARbwvhupQ)
-- [Kurzgesagt](https://t.me/gamedevporn/281)
 - [Overwatch Game Design \[Extra Credits\] \[1\]](https://youtu.be/4DynhzEQtog) [\[2\]](https://youtu.be/NEpeGSFQ1tM)
 - [Pay for Pleasure, Not Pain \[Greg Costikyan\]](https://www.youtube.com/watch?v=swNAalXPv3U)
 - [Retro Games \[Digital Foundry\]](https://www.youtube.com/playlist?list=PLY9cZ8nX4xmlpd1RE8_toocbU9cND7U-A)
 - [GAME OVERTHINKER \[Movie Bob\]](https://www.youtube.com/playlist?list=PL1WoYVvJ35Xq_Uor-To5I6FC9cXLlXud7)
-- [Nuclear Fruit \[Ahoy\]](https://www.youtube.com/playlist?list=PLOQZmjD6P2Hm47oJBiqdLfmneDK0MrsfU)
 - [Rediscovering Mystery \[Noclip\]](https://www.youtube.com/watch?v=z2g_0QQRjYY)
 - [Building a Paper Prototype For Your Narrative Design \[Disney\] \[Jamie Antonisse\]](https://youtu.be/taxcb_5lEI8)
 - [A Brief History of Graphics \[Ahoy\]](https://youtu.be/QyjyWUrHsFc)
 - [The Future of Art Production in Games \[Naughty Dog\] \[Andrew Maximov\]](https://youtu.be/7Rt0wOyCCAI)
-- [Elon Musk @ TED 2017](https://youtu.be/GPaYrhUZSYQ)
 - [Defining Depth \[Turbo Button\]](https://youtu.be/VxRxh8Ka5H8)
 - [Mechanically Speaking: Shooting in First Person \[game array\]](https://youtu.be/13iMO9s-q0c)
 - [Scheduled multiplayer \[Mr Wendal\]](https://www.youtube.com/watch?v=u-sbypLOjZM)
