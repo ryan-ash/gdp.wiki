@@ -144,6 +144,7 @@
 - [Shadron](http://www.arteryengine.com/shadron/)
 - [Contact Books](http://neoprofessor.com/e-books/)
 - [Habrahabr Game Dev Link Archive](https://habrahabr.ru/company/miip/blog/313326/)
+- [Unicode Character Table](https://unicode-table.com/en/#control-character)
 
 
 ## Topics
