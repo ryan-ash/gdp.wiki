@@ -28,4 +28,6 @@
 - [Gamkedo Club \[online dev teams\]](http://gamkedo.club/)
 - [Game Dev Slack](https://gamedevslack.herokuapp.com/)
 - [GTP Indie Cup \[ru\]](https://indiecup.gtpmedia.net/)
-- [GDP Chat \[ru\]](https://t.me/gamedevliveshow)
+- [GDP Chat \[ru\]](https://t.me/gamedevcoffeeshop)
+- [Unreal Engine Chat \[ru\]](https://t.me/UnrealEngine4)
+- [Unreal Engine Freelance Board \[ru\]](https://t.me/unrealenginecis/180)
