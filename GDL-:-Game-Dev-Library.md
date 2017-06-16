@@ -44,6 +44,7 @@
 - [Insomniac @ GDC \[1\]](http://www.gdcvault.com/play/1014376/Creating-Satisfying-Combat-Experiences-at) [\[2\]](http://www.gdcvault.com/play/1022115/Level-Design-in-a-Day)
 - [Overwatch \[Blizzard\]](https://youtu.be/bj56ejM5EcU)
 - [Skyrim \[Bethesda\]](https://www.youtube.com/watch?v=gX1qAxc_OX0)
+- [LawBreakers \[Boss Key\] \[1\]](https://www.youtube.com/playlist?list=PLmqwOaIrC3SxO-aCunBsKEpPrMSxC-0f6) [\[2\]](https://youtu.be/z1v74pbOSps)
 
 
 ## Dev Games
@@ -74,6 +75,8 @@
 - [Game Dev Slack](https://gamedevslack.herokuapp.com/)
 - [GTP Indie Cup \[ru\]](https://indiecup.gtpmedia.net/)
 - [GDP Chat \[ru\]](https://t.me/gamedevliveshow)
+- [Unreal Engine Chat \[ru\]](https://t.me/UnrealEngine4)
+- [Unreal Engine Freelance Board \[ru\]](https://t.me/unrealenginecis/180)
 
 
 ## Mind Mixer
