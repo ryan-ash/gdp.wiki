@@ -227,3 +227,4 @@
 - [Designers Are from Saturn, Programmers Are from Uranus \[Brian Schwab\]](https://youtu.be/6b-o_-Xb50E)
 - [Reward Psychology Without the Neurotrash \[Epic Games\] \[Ben Lewis-Evans\]](https://youtu.be/xkg9ocYDLr8)
 - [Indie Game: The Movie \[James Swirsky\] \[Lisanne Pajot\]](https://t.me/gamedevporn/531)
+- [Mad Skillz for Directing Dialogue \[DB Cooper\]](https://youtu.be/ElcZw3wg--4)
