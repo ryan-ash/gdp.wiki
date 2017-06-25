@@ -87,6 +87,7 @@
 - [Nuclear Fruit \[Ahoy\]](https://www.youtube.com/playlist?list=PLOQZmjD6P2Hm47oJBiqdLfmneDK0MrsfU)
 - [Elon Musk @ TED 2017](https://youtu.be/GPaYrhUZSYQ)
 - [The Hacker Wars \[Anonymous\]](https://youtu.be/ku9edEKvGuY)
+- [HyperNormalisation and Gaming \[Strat-Edgy\]](https://youtu.be/AdI757JhSeU)
 
 
 ## Platforms & Engines
