@@ -167,6 +167,7 @@
 - [Probability & Statistics](http://students.brown.edu/seeing-theory/)
 - [Animation](https://youtu.be/pEWCTWVkNyg)
 - [UE4 Mobile](https://t.me/gamedevporn/529)
+- [AI \[ru\/en\]](https://t.me/gamedevporn/545)
 
 
 ## Worth Reading
@@ -231,4 +232,3 @@
 - [Mad Skillz for Directing Dialogue \[DB Cooper\]](https://youtu.be/ElcZw3wg--4)
 - [How Overwatch Animation Conveys Character in First Person \[Extra Credits\]](http://youtu.be/1xeTMCPG2gg)
 - [Final Fantasy XI : How Difficulty Built a Community \[SoberDwarf\]](https://youtu.be/iVuqN0RBFcY)
-- [AI \[ru\/en\]](https://t.me/gamedevporn/545)
