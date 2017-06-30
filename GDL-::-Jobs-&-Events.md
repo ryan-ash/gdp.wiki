@@ -31,3 +31,7 @@
 - [GDP Chat \[ru\]](https://t.me/gamedevcoffeeshop)
 - [Unreal Engine Chat \[ru\]](https://t.me/UnrealEngine4)
 - [Unreal Engine Freelance Board \[ru\]](https://t.me/unrealenginecis/180)
+- [VR jobs \[AVRA\] \[ru\]](https://vr-j.ru/rabota/)
+- [Gamedev Org Chat \[ru\] \[Minsk\]](https://t.me/gsc_by)
+- [AVRA \[ru\]](https://t.me/avrahackathon)
+- [ProGameDev \[ru\]](https://t.me/progamedev)
