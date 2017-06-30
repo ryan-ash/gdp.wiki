@@ -36,3 +36,4 @@
 - [Animation](https://youtu.be/pEWCTWVkNyg)
 - [UE4 Mobile](https://t.me/gamedevporn/529)
 - [AI \[ru\/en\]](https://t.me/gamedevporn/545)
+- [VR](https://t.me/gamedevporn/547)
