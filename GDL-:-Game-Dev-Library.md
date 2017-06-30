@@ -77,6 +77,10 @@
 - [GDP Chat \[ru\]](https://t.me/gamedevliveshow)
 - [Unreal Engine Chat \[ru\]](https://t.me/UnrealEngine4)
 - [Unreal Engine Freelance Board \[ru\]](https://t.me/unrealenginecis/180)
+- [VR jobs \[AVRA\] \[ru\]](https://vr-j.ru/rabota/)
+- [Gamedev Org Chat \[ru\] \[Minsk\]](https://t.me/gsc_by)
+- [AVRA \[ru\]](https://t.me/avrahackathon)
+- [ProGameDev \[ru\]](https://t.me/progamedev)
 
 
 ## Mind Mixer
@@ -133,6 +137,8 @@
 - [Deus Ex \[Warren Spector\]](https://www.youtube.com/watch?v=tffX3VljTtI)
 - [Mass Effect: Andromeda \[kotaku\]](http://kotaku.com/the-story-behind-mass-effect-andromedas-troubled-five-1795886428)  [\[ru\]](http://telegra.ph/Kak-umirala-Andromeda-pyat-let-sozdaniya-samoj-spornoj-chasti-Mass-Effect-06-08)
 - [Sid Meier's Civilization \[Sid Meier \/ Bruce Shelley\]](https://www.youtube.com/watch?v=AJ-auWfJTts)
+- [Thumper \[Marc Flury\]](https://youtu.be/ckm8_SEIXQM)
+
 
 ## Pre-production
 - [Deus Ex](https://www.reddit.com/r/Games/comments/5crvld/full_dx1_design_doc_with_annotations_by_warren/)
@@ -168,6 +174,7 @@
 - [Animation](https://youtu.be/pEWCTWVkNyg)
 - [UE4 Mobile](https://t.me/gamedevporn/529)
 - [AI \[ru\/en\]](https://t.me/gamedevporn/545)
+- [VR](https://t.me/gamedevporn/547)
 
 
 ## Worth Reading
