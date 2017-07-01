@@ -92,6 +92,7 @@
 - [Elon Musk @ TED 2017](https://youtu.be/GPaYrhUZSYQ)
 - [The Hacker Wars \[Anonymous\]](https://youtu.be/ku9edEKvGuY)
 - [HyperNormalisation and Gaming \[Strat-Edgy\]](https://youtu.be/AdI757JhSeU)
+- [**Regret in Heaven \[exurb1a\]**](https://youtu.be/PAjHTno8fbY)
 
 
 ## Platforms & Engines
