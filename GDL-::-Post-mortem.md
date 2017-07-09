@@ -32,3 +32,4 @@
 - [Mass Effect: Andromeda \[kotaku\]](http://kotaku.com/the-story-behind-mass-effect-andromedas-troubled-five-1795886428)  [\[ru\]](http://telegra.ph/Kak-umirala-Andromeda-pyat-let-sozdaniya-samoj-spornoj-chasti-Mass-Effect-06-08)
 - [Sid Meier's Civilization \[Sid Meier \/ Bruce Shelley\]](https://www.youtube.com/watch?v=AJ-auWfJTts)
 - [Thumper \[Marc Flury\]](https://youtu.be/ckm8_SEIXQM)
+- [**Final Fantasy XIV \[Noclip\]**](https://youtu.be/Xs0yQKI7Yw4?list=PL-THgg8QnvU4EnxPlYmHiYqWoTsHQAYcw)
