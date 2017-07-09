@@ -37,3 +37,4 @@
 - [UE4 Mobile](https://t.me/gamedevporn/529)
 - [AI \[ru\/en\]](https://t.me/gamedevporn/545)
 - [VR](https://t.me/gamedevporn/547)
+- [**Netcode**](https://youtu.be/SDdVmhpxY8k)
