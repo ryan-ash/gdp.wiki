@@ -92,7 +92,8 @@
 - [Elon Musk @ TED 2017](https://youtu.be/GPaYrhUZSYQ)
 - [The Hacker Wars \[Anonymous\]](https://youtu.be/ku9edEKvGuY)
 - [HyperNormalisation and Gaming \[Strat-Edgy\]](https://youtu.be/AdI757JhSeU)
-- [**Regret in Heaven \[exurb1a\]**](https://youtu.be/PAjHTno8fbY)
+- [Regret in Heaven \[exurb1a\]](https://youtu.be/PAjHTno8fbY)
+- [**Don't Die \[David Wolinsky\]**](https://nodontdie.com/)
 
 
 ## Platforms & Engines
@@ -139,6 +140,7 @@
 - [Mass Effect: Andromeda \[kotaku\]](http://kotaku.com/the-story-behind-mass-effect-andromedas-troubled-five-1795886428)  [\[ru\]](http://telegra.ph/Kak-umirala-Andromeda-pyat-let-sozdaniya-samoj-spornoj-chasti-Mass-Effect-06-08)
 - [Sid Meier's Civilization \[Sid Meier \/ Bruce Shelley\]](https://www.youtube.com/watch?v=AJ-auWfJTts)
 - [Thumper \[Marc Flury\]](https://youtu.be/ckm8_SEIXQM)
+- [**Final Fantasy XIV \[Noclip\]**](https://youtu.be/Xs0yQKI7Yw4?list=PL-THgg8QnvU4EnxPlYmHiYqWoTsHQAYcw)
 
 
 ## Pre-production
@@ -176,6 +178,7 @@
 - [UE4 Mobile](https://t.me/gamedevporn/529)
 - [AI \[ru\/en\]](https://t.me/gamedevporn/545)
 - [VR](https://t.me/gamedevporn/547)
+- [**Netcode**](https://youtu.be/SDdVmhpxY8k)
 
 
 ## Worth Reading
@@ -240,3 +243,4 @@
 - [Mad Skillz for Directing Dialogue \[DB Cooper\]](https://youtu.be/ElcZw3wg--4)
 - [How Overwatch Animation Conveys Character in First Person \[Extra Credits\]](http://youtu.be/1xeTMCPG2gg)
 - [Final Fantasy XI : How Difficulty Built a Community \[SoberDwarf\]](https://youtu.be/iVuqN0RBFcY)
+- [**True Detective | How to Develop Character \[Film Radar\]**](https://youtu.be/qgs-saf5Se8)
