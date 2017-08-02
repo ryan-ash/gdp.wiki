@@ -4,7 +4,7 @@
 [・◼ **Dev Diary**](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [・◻ Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [・◻ Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
-[・◻ Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[・◻ Social, Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Social,-Jobs-&-Events)\
 [・◻ Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [・◻ Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [・◻ Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
@@ -32,3 +32,4 @@
 - [Overwatch \[Blizzard\]](https://youtu.be/bj56ejM5EcU)
 - [Skyrim \[Bethesda\]](https://www.youtube.com/watch?v=gX1qAxc_OX0)
 - [LawBreakers \[Boss Key\] \[1\]](https://www.youtube.com/playlist?list=PLmqwOaIrC3SxO-aCunBsKEpPrMSxC-0f6) [\[2\]](https://youtu.be/z1v74pbOSps)
+- [**CD Projekt**](https://youtu.be/WMA75tqwFQQ)
