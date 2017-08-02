@@ -4,7 +4,7 @@
 [・◻ Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [・◻ Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [・◻ Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
-[・◻ Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[・◻ Social, Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Social,-Jobs-&-Events)\
 [・◻ Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [・◻ Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [・◻ Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
@@ -27,5 +27,6 @@
 - [Font Awesome \[Unity\]](https://t.me/gamedevporn/180)
 - [Shadron](http://www.arteryengine.com/shadron/)
 - [Contact Books](http://neoprofessor.com/e-books/)
-- [Habrahabr Game Dev Link Archive](https://habrahabr.ru/company/miip/blog/313326/)
+- [Habrahabr Game Dev Link Archive \[ru\]](https://habrahabr.ru/company/miip/blog/313326/)
 - [Unicode Character Table](https://unicode-table.com/en/#control-character)
+- [**ShoeBox \[Sprites\Animation Tools\]**](http://renderhjs.net/shoebox/)
