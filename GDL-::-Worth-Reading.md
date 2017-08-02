@@ -4,7 +4,7 @@
 [・◻ Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [・◻ Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [・◻ Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
-[・◻ Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[・◻ Social, Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Social,-Jobs-&-Events)\
 [・◻ Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [・◻ Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [・◻ Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
@@ -40,3 +40,4 @@
 - [Retronator Magazine](https://medium.com/retronator-magazine/all-the-free-content-from-pixel-art-academy-736c8e9bfbaa#.yki0mwn4t)
 - [Street Fighter Artist's Guide \[Capcom\]](http://bit.ly/2n9z0CN)
 - [The Perfect Apology \[Rami Ismail\]](http://ramiismail.com/2017/06/the-perfect-apology/)
+- [**How developers really deal with bugs \[en\]**](http://www.eurogamer.net/articles/2017-07-19-a-devs-eye-view-of-bugs) [**\[ru\]**](https://dtf.ru/8472-vasha-igra-slomana-pofiksite)
