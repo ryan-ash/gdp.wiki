@@ -4,7 +4,7 @@
 [・◻ Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [・◻ Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [・◻ Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
-[・◻ Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[・◻ Social, Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Social,-Jobs-&-Events)\
 [・◻ Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [・◻ Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [・◻ Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
@@ -58,4 +58,6 @@
 - [Mad Skillz for Directing Dialogue \[DB Cooper\]](https://youtu.be/ElcZw3wg--4)
 - [How Overwatch Animation Conveys Character in First Person \[Extra Credits\]](http://youtu.be/1xeTMCPG2gg)
 - [Final Fantasy XI : How Difficulty Built a Community \[SoberDwarf\]](https://youtu.be/iVuqN0RBFcY)
-- [**True Detective | How to Develop Character \[Film Radar\]**](https://youtu.be/qgs-saf5Se8)
+- [True Detective | How to Develop Character \[Film Radar\]](https://youtu.be/qgs-saf5Se8)
+- [**An Approach to Holistic Level Design \[Steve Lee\]**](https://youtu.be/CpOoTAVeEcU)
+- [**Bend the Physics Engine to Your Will \[Bennett Foddy\]**](https://youtu.be/NwPIoVW65pE)
