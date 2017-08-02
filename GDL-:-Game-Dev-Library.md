@@ -67,7 +67,7 @@
 - [Boss Key \[LawBreakers\]](https://www.twitch.tv/bosskeyproductions)
 
 
-## Jobs & Events
+## Social, Jobs & Events
 - [SUPERHOT TEAM \[Lodz, Poland\]](http://superhotgame.com/jobs/)
 - [Game Dev Map](http://www.gamedevmap.com/)
 - [Gameconfs \[1\]](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
