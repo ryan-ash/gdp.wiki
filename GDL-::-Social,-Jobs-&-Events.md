@@ -4,7 +4,7 @@
 [・◻ Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [・◻ Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [・◻ Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
-[・◼ **Jobs & Events**](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[・◼ **Social, Jobs & Events**](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
 [・◻ Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [・◻ Platforms & Engines](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [・◻ Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
@@ -19,8 +19,7 @@
 
 # Game Dev Library
 
-## Jobs & Events
-- [SUPERHOT TEAM \[Lodz, Poland\]](http://superhotgame.com/jobs/)
+## Social, Jobs & Events
 - [Game Dev Map](http://www.gamedevmap.com/)
 - [Gameconfs \[1\]](http://www.gameconfs.com/) [\[2\]](http://devgamm.com/) [\[3\]](https://www.facebook.com/tatsiana.tsygan/events?lst=100000262380795%3A100000506592262%3A1496618593)
 - [Indie Game Jams](http://www.indiegamejams.com/)
@@ -33,5 +32,10 @@
 - [Unreal Engine Freelance Board \[ru\]](https://t.me/unrealenginecis/180)
 - [VR jobs \[AVRA\] \[ru\]](https://vr-j.ru/rabota/)
 - [Gamedev Org Chat \[ru\] \[Minsk\]](https://t.me/gsc_by)
-- [AVRA \[ru\]](https://t.me/avrahackathon)
+- [VR\AR Association Chat (AVRA) \[ru\]](https://t.me/avrahackathon)
 - [ProGameDev \[ru\]](https://t.me/progamedev)
+- [**Gamedev Job Board \[ru\] \[1\]**](https://t.me/gamedevjob) [**\[2\]**](https://t.me/devjobs)
+- [**Legal Gamedev Chat \[ru\]**](https://t.me/legalgd)
+- [**KDI Podcast Chat \[ru\]**](https://t.me/kdicast)
+- [**Game Analytics \[ru\]**](https://t.me/gameanalytics)
+- [**Unity3D Chat \[ru\]**](https://t.me/unity3d_ru)
