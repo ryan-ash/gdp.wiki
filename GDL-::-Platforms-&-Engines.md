@@ -4,7 +4,7 @@
 [・◻ Dev Diary](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Diary)\
 [・◻ Dev Games](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Games)\
 [・◻ Dev Stream](https://github.com/ryan-ash/gdp/wiki/GDL-::-Dev-Stream)\
-[・◻ Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Jobs-&-Events)\
+[・◻ Social, Jobs & Events](https://github.com/ryan-ash/gdp/wiki/GDL-::-Social,-Jobs-&-Events)\
 [・◻ Mind Mixer](https://github.com/ryan-ash/gdp/wiki/GDL-::-Mind-Mixer)\
 [・◼ **Platforms & Engines**](https://github.com/ryan-ash/gdp/wiki/GDL-::-Platforms-&-Engines)\
 [・◻ Podcast](https://github.com/ryan-ash/gdp/wiki/GDL-::-Podcast)\
@@ -36,5 +36,7 @@
 - [PICO-8 \[$15\]](https://www.lexaloffle.com/pico-8.php)
 - [Voxatron \[$20\]](https://www.lexaloffle.com/voxatron.php)
 - [Omega2 \[$5\]](https://www.indiegogo.com/projects/omega2-5-linux-computer-with-wi-fi-made-for-iot#/)
-- [Telegram Gaming \[free\]](https://t.me/gamedevporn/311)
+- [Telegram Gaming \[free\]](https://core.telegram.org/bots/games)
 - [Xbox Live \[free\]](https://developer.microsoft.com/en-us/games/xbox/xboxlive/creator)
+- [**Facebook Instant Games \[free\]**](https://www.facebook.com/help/contact/173350173135692)
+- [**Corona \[free\]**](https://coronalabs.com/)
