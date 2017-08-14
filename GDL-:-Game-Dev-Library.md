@@ -36,7 +36,7 @@
 ## Dev Diary
 - [Devlogs at GameJolt](http://gamejolt.com/devlogs)
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
-- [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
+- [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0) [**\[3\]**](https://youtu.be/rEfUajzJv5U)
 - [Destiny \[Bungie\] \[1\]](https://www.youtube.com/watch?v=D5-P9emLQrI) [\[2\]](https://youtu.be/UU92a5pKV6k) [\[3\]](https://youtu.be/CXFLu8cityA) [\[4\]](https://youtu.be/V9KBUXyGnAA)
 - [Destiny 2 \[Bungie\] \[1\]](https://youtu.be/__ktTp5euGg) [\[2\]](https://youtu.be/58XtTJJ2mF4)
 - [Doom 2016 \[id\] \[1\]](https://www.youtube.com/watch?v=ua-f0ypVbPA) [\[2\]](https://www.youtube.com/watch?v=1g-7-dFXOUU) [\[3\]](http://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/) [\[4\]](https://youtu.be/PS6SBnccxMA) [\[5\]](https://www.youtube.com/watch?v=vsoVQWnSOfM) [\[6\]](https://www.youtube.com/watch?v=r0nOsuaPDeg) [\[7\]](https://www.youtube.com/watch?v=LVLecokaRv4) [\[8\]](https://www.youtube.com/watch?v=Bthei5ylvZ4)
@@ -102,6 +102,7 @@
 - [Regret in Heaven \[exurb1a\]](https://youtu.be/PAjHTno8fbY)
 - [Don't Die \[David Wolinsky\]](https://nodontdie.com/)
 - [Fifth Generation of Consoles \[Zero Punctuation\]](https://youtu.be/Oc-Gt4T7b2E)
+- [**Noah Caldwell-Gervais**](https://www.youtube.com/user/broadcaststsatic/videos?flow=grid&view=0&sort=p)
 
 
 ## Platforms & Engines
@@ -125,6 +126,8 @@
 - [Xbox Live \[free\]](https://developer.microsoft.com/en-us/games/xbox/xboxlive/creator)
 - [Facebook Instant Games \[free\]](https://www.facebook.com/help/contact/173350173135692)
 - [Corona \[free\]](https://coronalabs.com/)
+- [**Kano Computer Kit \[$150-280\]**](https://kano.me/store/row/products/kano-complete)
+- [**Kano Pixel Kit \[$80\]**](https://kano.me/store/row/products/pixel-kit)
 
 
 ## Podcast
@@ -137,6 +140,7 @@
 - [The Debug Log](http://thedebuglog.com/)
 - [IGN Unfiltered \[IGN\]](http://www.ign.com/articles/2016/02/04/ign-unfiltered-every-episode-ever) [\[yt\]](https://www.youtube.com/playlist?list=PLraFbwCoisJCHRcOr2TAHBM8-q05O1Qq5) [\[iTunes\]](https://itunes.apple.com/us/podcast/ign-unfiltered/id1044840362?mt=2&uo=4&at=10l6XA)
 - [Garage GameDesign \[ru\]](https://ugd.podster.fm/) [\[iTunes\]](https://itunes.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD/id1008699731?mt=2)
+- [**FCOVilnius \[ru \ en\] \[podster\]**](https://fco.podster.fm/) [**\[iTunes\]**](https://itunes.apple.com/us/podcast/flazm-%D0%B8-charlie-oscar-%D0%B2-%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B5/id961156573?mt=2)
 
 
 ## Post-mortem
@@ -176,7 +180,7 @@
 ## Topics
 - [Optimization \[Unity\]](https://t.me/gamedevporn/21)
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
-- [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc)
+- [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc) [**\[8\]**](https://gamedevelopment.tutsplus.com/series/a-beginners-guide-to-coding-graphics-shaders--cms-834) [**\[ru\]**](https://habrahabr.ru/post/333002/)
 - [WebGL \[1\]](http://threejs.org/)
 - [git](http://rogerdudler.github.io/git-guide/)
 - [DX12 & Vulkan](https://youtu.be/r0fgEVEgK_k)
@@ -218,6 +222,7 @@
 - [Street Fighter Artist's Guide \[Capcom\]](http://bit.ly/2n9z0CN)
 - [The Perfect Apology \[Rami Ismail\]](http://ramiismail.com/2017/06/the-perfect-apology/)
 - [How developers really deal with bugs \[en\]](http://www.eurogamer.net/articles/2017-07-19-a-devs-eye-view-of-bugs) [\[ru\]](https://dtf.ru/8472-vasha-igra-slomana-pofiksite)
+- [**The indie games are too damn cheap \[Sergey Galyonkin\]**](https://goo.gl/rdkRp8)
 
 
 ## Worth Watching
@@ -262,3 +267,6 @@
 - [True Detective | How to Develop Character \[Film Radar\]](https://youtu.be/qgs-saf5Se8)
 - [An Approach to Holistic Level Design \[Steve Lee\]](https://youtu.be/CpOoTAVeEcU)
 - [Bend the Physics Engine to Your Will \[Bennett Foddy\]](https://youtu.be/NwPIoVW65pE)
+- [**FTL: 5 years later, Fireside chat \[Justin Ma \ David Cook\]**](https://youtu.be/42rqT_htY7o)
+- [**Tacoma: Why The Little Details Matter \[Writing on Games\]**](https://youtu.be/eVxVaX0GqyQ)
+- [**The Most Important Game of 2017 \[Raycevick\]**](https://youtu.be/7e2zNsfvtUU)
