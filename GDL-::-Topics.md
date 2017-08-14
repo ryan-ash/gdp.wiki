@@ -22,7 +22,7 @@
 ## Topics
 - [Optimization \[Unity\]](https://t.me/gamedevporn/21)
 - [Pathfinding](http://www.redblobgames.com/pathfinding/a-star/introduction.html)
-- [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc)
+- [Shaders \[1\]](https://www.youtube.com/watch?v=dCvE0uJbP-I) [\[2\]](https://www.youtube.com/watch?v=4gyP94hsC14) [\[3\]](https://www.youtube.com/watch?v=zGIx8SBrz5o) [\[4\]](https://thebookofshaders.com/) [\[5\]](https://www.youtube.com/watch?v=u4Iz5AJa31Q) [\[6\]](https://www.youtube.com/watch?v=SMLbbi8oaO8) [\[7\]](https://youtu.be/dBsmaSJhUsc) [**\[8\]**](https://gamedevelopment.tutsplus.com/series/a-beginners-guide-to-coding-graphics-shaders--cms-834) [**\[ru\]**](https://habrahabr.ru/post/333002/)
 - [WebGL \[1\]](http://threejs.org/)
 - [git](http://rogerdudler.github.io/git-guide/)
 - [DX12 & Vulkan](https://youtu.be/r0fgEVEgK_k)
