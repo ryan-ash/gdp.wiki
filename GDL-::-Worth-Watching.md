@@ -59,5 +59,5 @@
 - [How Overwatch Animation Conveys Character in First Person \[Extra Credits\]](http://youtu.be/1xeTMCPG2gg)
 - [Final Fantasy XI : How Difficulty Built a Community \[SoberDwarf\]](https://youtu.be/iVuqN0RBFcY)
 - [True Detective | How to Develop Character \[Film Radar\]](https://youtu.be/qgs-saf5Se8)
-- [**An Approach to Holistic Level Design \[Steve Lee\]**](https://youtu.be/CpOoTAVeEcU)
-- [**Bend the Physics Engine to Your Will \[Bennett Foddy\]**](https://youtu.be/NwPIoVW65pE)
+- [An Approach to Holistic Level Design \[Steve Lee\]](https://youtu.be/CpOoTAVeEcU)
+- [Bend the Physics Engine to Your Will \[Bennett Foddy\]](https://youtu.be/NwPIoVW65pE)
