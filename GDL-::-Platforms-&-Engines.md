@@ -40,3 +40,5 @@
 - [Xbox Live \[free\]](https://developer.microsoft.com/en-us/games/xbox/xboxlive/creator)
 - [Facebook Instant Games \[free\]](https://www.facebook.com/help/contact/173350173135692)
 - [Corona \[free\]](https://coronalabs.com/)
+- [**Kano Computer Kit \[$150-280\]**](https://kano.me/store/row/products/kano-complete)
+- [**Kano Pixel Kit \[$80\]**](https://kano.me/store/row/products/pixel-kit)
