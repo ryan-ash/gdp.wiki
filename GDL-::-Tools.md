@@ -29,4 +29,4 @@
 - [Contact Books](http://neoprofessor.com/e-books/)
 - [Habrahabr Game Dev Link Archive \[ru\]](https://habrahabr.ru/company/miip/blog/313326/)
 - [Unicode Character Table](https://unicode-table.com/en/#control-character)
-- [**ShoeBox \[Sprites\Animation Tools\]**](http://renderhjs.net/shoebox/)
+- [ShoeBox \[Sprites\Animation Tools\]](http://renderhjs.net/shoebox/)
