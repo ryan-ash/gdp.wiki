@@ -41,3 +41,4 @@
 - [Street Fighter Artist's Guide \[Capcom\]](http://bit.ly/2n9z0CN)
 - [The Perfect Apology \[Rami Ismail\]](http://ramiismail.com/2017/06/the-perfect-apology/)
 - [How developers really deal with bugs \[en\]](http://www.eurogamer.net/articles/2017-07-19-a-devs-eye-view-of-bugs) [\[ru\]](https://dtf.ru/8472-vasha-igra-slomana-pofiksite)
+- [**The indie games are too damn cheap \[Sergey Galyonkin\]**](https://goo.gl/rdkRp8)
