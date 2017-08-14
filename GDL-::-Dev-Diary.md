@@ -32,4 +32,4 @@
 - [Overwatch \[Blizzard\]](https://youtu.be/bj56ejM5EcU)
 - [Skyrim \[Bethesda\]](https://www.youtube.com/watch?v=gX1qAxc_OX0)
 - [LawBreakers \[Boss Key\] \[1\]](https://www.youtube.com/playlist?list=PLmqwOaIrC3SxO-aCunBsKEpPrMSxC-0f6) [\[2\]](https://youtu.be/z1v74pbOSps)
-- [**CD Projekt**](https://youtu.be/WMA75tqwFQQ)
+- [CD Projekt](https://youtu.be/WMA75tqwFQQ)
