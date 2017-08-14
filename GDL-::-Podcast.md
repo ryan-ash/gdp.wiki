@@ -27,5 +27,5 @@
 - [The Co-Optional Podcast](https://www.youtube.com/playlist?list=PLFE010B0EEA9E5F06)
 - [Jolt Cast](https://www.youtube.com/playlist?list=PLbibdq_9R9TFF_wj7K8egeMUWXxQ9IGgF)
 - [The Debug Log](http://thedebuglog.com/)
-- [**IGN Unfiltered \[IGN\]**](http://www.ign.com/articles/2016/02/04/ign-unfiltered-every-episode-ever) [**\[yt\]**](https://www.youtube.com/playlist?list=PLraFbwCoisJCHRcOr2TAHBM8-q05O1Qq5) [**\[iTunes\]**](https://itunes.apple.com/us/podcast/ign-unfiltered/id1044840362?mt=2&uo=4&at=10l6XA)
-- [**Garage GameDesign \[ru\]**](https://ugd.podster.fm/) [**\[iTunes\]**](https://itunes.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD/id1008699731?mt=2)
+- [IGN Unfiltered \[IGN\]](http://www.ign.com/articles/2016/02/04/ign-unfiltered-every-episode-ever) [\[yt\]](https://www.youtube.com/playlist?list=PLraFbwCoisJCHRcOr2TAHBM8-q05O1Qq5) [\[iTunes\]](https://itunes.apple.com/us/podcast/ign-unfiltered/id1044840362?mt=2&uo=4&at=10l6XA)
+- [Garage GameDesign \[ru\]](https://ugd.podster.fm/) [\[iTunes\]](https://itunes.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD/id1008699731?mt=2)
