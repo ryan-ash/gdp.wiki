@@ -38,5 +38,5 @@
 - [Omega2 \[$5\]](https://www.indiegogo.com/projects/omega2-5-linux-computer-with-wi-fi-made-for-iot#/)
 - [Telegram Gaming \[free\]](https://core.telegram.org/bots/games)
 - [Xbox Live \[free\]](https://developer.microsoft.com/en-us/games/xbox/xboxlive/creator)
-- [**Facebook Instant Games \[free\]**](https://www.facebook.com/help/contact/173350173135692)
-- [**Corona \[free\]**](https://coronalabs.com/)
+- [Facebook Instant Games \[free\]](https://www.facebook.com/help/contact/173350173135692)
+- [Corona \[free\]](https://coronalabs.com/)
