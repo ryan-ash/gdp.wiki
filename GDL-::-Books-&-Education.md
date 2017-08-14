@@ -30,4 +30,4 @@
 - [Masters of Doom \[1\]](https://www.amazon.com/Masters-Doom-Created-Transformed-Culture/dp/0812972155) [\[2\]](https://www.audible.com/pd/Bios-Memoirs/Masters-of-Doom-Audiobook/B008K8BQG6?qid=1496808901&sr=1-1)
 - [Game AI Pro](http://www.gameaipro.com/)
 - [Console Wars](https://www.amazon.com/Console-Wars-Nintendo-Defined-Generation/dp/0062276700)
-- [**Product Analytics Playbook \[Amplitude\] \[1\]**](https://github.com/ryan-ash/gdp/raw/master/books/Product%20Analytics%20Playbook%20vol.1%20-%20Mastering%20Retention.pdf)
+- [Product Analytics Playbook \[Amplitude\] \[1\]](https://github.com/ryan-ash/gdp/raw/master/books/Product%20Analytics%20Playbook%20vol.1%20-%20Mastering%20Retention.pdf)
