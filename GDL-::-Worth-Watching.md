@@ -61,3 +61,6 @@
 - [True Detective | How to Develop Character \[Film Radar\]](https://youtu.be/qgs-saf5Se8)
 - [An Approach to Holistic Level Design \[Steve Lee\]](https://youtu.be/CpOoTAVeEcU)
 - [Bend the Physics Engine to Your Will \[Bennett Foddy\]](https://youtu.be/NwPIoVW65pE)
+- [**FTL: 5 years later, Fireside chat \[Justin Ma \ David Cook\]**](https://youtu.be/42rqT_htY7o)
+- [**Tacoma: Why The Little Details Matter \[Writing on Games\]**](https://youtu.be/eVxVaX0GqyQ)
+- [**The Most Important Game of 2017 \[Raycevick\]**](https://youtu.be/7e2zNsfvtUU)
