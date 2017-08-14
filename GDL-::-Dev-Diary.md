@@ -22,7 +22,7 @@
 ## Dev Diary
 - [Devlogs at GameJolt](http://gamejolt.com/devlogs)
 - [Deus Ex \[Eidos Montreal\] \[1\]](https://www.youtube.com/playlist?list=PL6DD2AD416F100098) [\[2\]](https://www.youtube.com/playlist?list=PLjC6-_wmqe3fysat1aLSKPrclAh4a2HXG) [\[3\]](https://www.youtube.com/watch?v=eg2kG-W5xo8&list=PL5X8LHBHCqpKZe3i7IW2mh6zO8xY0niz9)
-- [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0)
+- [Hellblade \[Ninja Theory\] \[1\]](https://www.youtube.com/playlist?list=PLbpkF8TRYizaT6GfMcKBG-RoUOQ6BJRXp) [\[2\]](https://www.youtube.com/watch?v=KeNXEjNkEs0) [**\[3\]**](https://youtu.be/rEfUajzJv5U)
 - [Destiny \[Bungie\] \[1\]](https://www.youtube.com/watch?v=D5-P9emLQrI) [\[2\]](https://youtu.be/UU92a5pKV6k) [\[3\]](https://youtu.be/CXFLu8cityA) [\[4\]](https://youtu.be/V9KBUXyGnAA)
 - [Destiny 2 \[Bungie\] \[1\]](https://youtu.be/__ktTp5euGg) [\[2\]](https://youtu.be/58XtTJJ2mF4)
 - [Doom 2016 \[id\] \[1\]](https://www.youtube.com/watch?v=ua-f0ypVbPA) [\[2\]](https://www.youtube.com/watch?v=1g-7-dFXOUU) [\[3\]](http://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/) [\[4\]](https://youtu.be/PS6SBnccxMA) [\[5\]](https://www.youtube.com/watch?v=vsoVQWnSOfM) [\[6\]](https://www.youtube.com/watch?v=r0nOsuaPDeg) [\[7\]](https://www.youtube.com/watch?v=LVLecokaRv4) [\[8\]](https://www.youtube.com/watch?v=Bthei5ylvZ4)
