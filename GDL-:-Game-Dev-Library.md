@@ -30,7 +30,7 @@
 - [Masters of Doom \[1\]](https://www.amazon.com/Masters-Doom-Created-Transformed-Culture/dp/0812972155) [\[2\]](https://www.audible.com/pd/Bios-Memoirs/Masters-of-Doom-Audiobook/B008K8BQG6?qid=1496808901&sr=1-1)
 - [Game AI Pro](http://www.gameaipro.com/)
 - [Console Wars](https://www.amazon.com/Console-Wars-Nintendo-Defined-Generation/dp/0062276700)
-- [**Product Analytics Playbook \[Amplitude\] \[1\]**](https://github.com/ryan-ash/gdp/raw/master/books/Product%20Analytics%20Playbook%20vol.1%20-%20Mastering%20Retention.pdf)
+- [Product Analytics Playbook \[Amplitude\] \[1\]](https://github.com/ryan-ash/gdp/raw/master/books/Product%20Analytics%20Playbook%20vol.1%20-%20Mastering%20Retention.pdf)
 
 
 ## Dev Diary
@@ -46,7 +46,7 @@
 - [Overwatch \[Blizzard\]](https://youtu.be/bj56ejM5EcU)
 - [Skyrim \[Bethesda\]](https://www.youtube.com/watch?v=gX1qAxc_OX0)
 - [LawBreakers \[Boss Key\] \[1\]](https://www.youtube.com/playlist?list=PLmqwOaIrC3SxO-aCunBsKEpPrMSxC-0f6) [\[2\]](https://youtu.be/z1v74pbOSps)
-- [**CD Projekt**](https://youtu.be/WMA75tqwFQQ)
+- [CD Projekt](https://youtu.be/WMA75tqwFQQ)
 
 
 ## Dev Games
@@ -83,11 +83,11 @@
 - [Gamedev Org Chat \[ru\] \[Minsk\]](https://t.me/gsc_by)
 - [VR\AR Association Chat (AVRA) \[ru\]](https://t.me/avrahackathon)
 - [ProGameDev \[ru\]](https://t.me/progamedev)
-- [**Gamedev Job Board \[ru\] \[1\]**](https://t.me/gamedevjob) [**\[2\]**](https://t.me/devjobs)
-- [**Legal Gamedev Chat \[ru\]**](https://t.me/legalgd)
-- [**KDI Podcast Chat \[ru\]**](https://t.me/kdicast)
-- [**Game Analytics \[ru\]**](https://t.me/gameanalytics)
-- [**Unity3D Chat \[ru\]**](https://t.me/unity3d_ru)
+- [Gamedev Job Board \[ru\] \[1\]](https://t.me/gamedevjob) [\[2\]](https://t.me/devjobs)
+- [Legal Gamedev Chat \[ru\]](https://t.me/legalgd)
+- [KDI Podcast Chat \[ru\]](https://t.me/kdicast)
+- [Game Analytics \[ru\]](https://t.me/gameanalytics)
+- [Unity3D Chat \[ru\]](https://t.me/unity3d_ru)
 
 
 ## Mind Mixer
@@ -101,7 +101,7 @@
 - [HyperNormalisation and Gaming \[Strat-Edgy\]](https://youtu.be/AdI757JhSeU)
 - [Regret in Heaven \[exurb1a\]](https://youtu.be/PAjHTno8fbY)
 - [Don't Die \[David Wolinsky\]](https://nodontdie.com/)
-- [**Fifth Generation of Consoles \[Zero Punctuation\]**](https://youtu.be/Oc-Gt4T7b2E)
+- [Fifth Generation of Consoles \[Zero Punctuation\]](https://youtu.be/Oc-Gt4T7b2E)
 
 
 ## Platforms & Engines
@@ -123,8 +123,8 @@
 - [Omega2 \[$5\]](https://www.indiegogo.com/projects/omega2-5-linux-computer-with-wi-fi-made-for-iot#/)
 - [Telegram Gaming \[free\]](https://core.telegram.org/bots/games)
 - [Xbox Live \[free\]](https://developer.microsoft.com/en-us/games/xbox/xboxlive/creator)
-- [**Facebook Instant Games \[free\]**](https://www.facebook.com/help/contact/173350173135692)
-- [**Corona \[free\]**](https://coronalabs.com/)
+- [Facebook Instant Games \[free\]](https://www.facebook.com/help/contact/173350173135692)
+- [Corona \[free\]](https://coronalabs.com/)
 
 
 ## Podcast
@@ -135,8 +135,8 @@
 - [The Co-Optional Podcast](https://www.youtube.com/playlist?list=PLFE010B0EEA9E5F06)
 - [Jolt Cast](https://www.youtube.com/playlist?list=PLbibdq_9R9TFF_wj7K8egeMUWXxQ9IGgF)
 - [The Debug Log](http://thedebuglog.com/)
-- [**IGN Unfiltered \[IGN\]**](http://www.ign.com/articles/2016/02/04/ign-unfiltered-every-episode-ever) [**\[yt\]**](https://www.youtube.com/playlist?list=PLraFbwCoisJCHRcOr2TAHBM8-q05O1Qq5) [**\[iTunes\]**](https://itunes.apple.com/us/podcast/ign-unfiltered/id1044840362?mt=2&uo=4&at=10l6XA)
-- [**Garage GameDesign \[ru\]**](https://ugd.podster.fm/) [**\[iTunes\]**](https://itunes.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD/id1008699731?mt=2)
+- [IGN Unfiltered \[IGN\]](http://www.ign.com/articles/2016/02/04/ign-unfiltered-every-episode-ever) [\[yt\]](https://www.youtube.com/playlist?list=PLraFbwCoisJCHRcOr2TAHBM8-q05O1Qq5) [\[iTunes\]](https://itunes.apple.com/us/podcast/ign-unfiltered/id1044840362?mt=2&uo=4&at=10l6XA)
+- [Garage GameDesign \[ru\]](https://ugd.podster.fm/) [\[iTunes\]](https://itunes.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD/id1008699731?mt=2)
 
 
 ## Post-mortem
@@ -170,7 +170,7 @@
 - [Contact Books](http://neoprofessor.com/e-books/)
 - [Habrahabr Game Dev Link Archive](https://habrahabr.ru/company/miip/blog/313326/)
 - [Unicode Character Table](https://unicode-table.com/en/#control-character)
-- [**ShoeBox \[Sprites\Animation Tools\]**](http://renderhjs.net/shoebox/)
+- [ShoeBox \[Sprites\Animation Tools\]](http://renderhjs.net/shoebox/)
 
 
 ## Topics
@@ -193,7 +193,7 @@
 - [VR](https://t.me/gamedevporn/547)
 - [Netcode](https://youtu.be/SDdVmhpxY8k)
 - [Publishers \[ru\]](https://t.me/gamedevporn/566)
-- [**Chat Games**](https://goo.gl/fAcaAx)
+- [Chat Games](https://goo.gl/fAcaAx)
 
 
 ## Worth Reading
@@ -217,7 +217,7 @@
 - [Retronator Magazine](https://medium.com/retronator-magazine/all-the-free-content-from-pixel-art-academy-736c8e9bfbaa#.yki0mwn4t)
 - [Street Fighter Artist's Guide \[Capcom\]](http://bit.ly/2n9z0CN)
 - [The Perfect Apology \[Rami Ismail\]](http://ramiismail.com/2017/06/the-perfect-apology/)
-- [**How developers really deal with bugs \[en\]**](http://www.eurogamer.net/articles/2017-07-19-a-devs-eye-view-of-bugs) [**\[ru\]**](https://dtf.ru/8472-vasha-igra-slomana-pofiksite)
+- [How developers really deal with bugs \[en\]](http://www.eurogamer.net/articles/2017-07-19-a-devs-eye-view-of-bugs) [\[ru\]](https://dtf.ru/8472-vasha-igra-slomana-pofiksite)
 
 
 ## Worth Watching
@@ -260,5 +260,5 @@
 - [How Overwatch Animation Conveys Character in First Person \[Extra Credits\]](http://youtu.be/1xeTMCPG2gg)
 - [Final Fantasy XI : How Difficulty Built a Community \[SoberDwarf\]](https://youtu.be/iVuqN0RBFcY)
 - [True Detective | How to Develop Character \[Film Radar\]](https://youtu.be/qgs-saf5Se8)
-- [**An Approach to Holistic Level Design \[Steve Lee\]**](https://youtu.be/CpOoTAVeEcU)
-- [**Bend the Physics Engine to Your Will \[Bennett Foddy\]**](https://youtu.be/NwPIoVW65pE)
+- [An Approach to Holistic Level Design \[Steve Lee\]](https://youtu.be/CpOoTAVeEcU)
+- [Bend the Physics Engine to Your Will \[Bennett Foddy\]](https://youtu.be/NwPIoVW65pE)
